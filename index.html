@@ -1,68 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ZNU Medicine Batch 3 - Microbiology Practical Mock Exam">
-  <title>ZNU | Microbiology Practical</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZNU | Microbiology Image Spotters — Batch 3</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand"><span class="brand-mark">ZNU</span><span>MEDICINE <small>BATCH 3</small></span></div>
-    <span class="tag">PRACTICAL REVISION</span>
-  </header>
-  <main class="container">
-    <section class="hero" id="home">
-      <div class="eyebrow">FACULTY OF HUMAN MEDICINE</div>
-      <h1>Microbiology<br><em>Practical Exam</em></h1>
-      <p class="lead">Test your practical knowledge, review explanations, and track your performance.</p>
-      <div class="stats">
-        <div><strong id="total-count">40</strong><span>Questions</span></div>
-        <div><strong>MCQ</strong><span>Format</span></div>
-        <div><strong>Instant</strong><span>Feedback</span></div>
-      </div>
-      <button class="primary" id="start-btn">Start Exam <span>→</span></button>
-      <p class="note">Questions are based on the uploaded ZNU practical revision PDF.</p>
-    </section>
-
-    <section class="exam hidden" id="exam">
-      <div class="exam-head">
-        <div><span class="eyebrow">PRACTICAL MOCK EXAM</span><h2>Question <span id="current-num">1</span><small> / <span id="total-num">40</span></small></h2></div>
-        <div class="timer-box"><span>PROGRESS</span><strong id="progress-label">0%</strong></div>
-      </div>
-      <div class="progress"><div id="progress-bar"></div></div>
-      <div class="question-card">
-        <div class="q-meta"><span id="q-topic">MICROBIOLOGY</span><span id="answered-label">Not answered</span></div>
-        <h3 id="question-text"></h3>
-        <div class="options" id="options"></div>
-        <div class="feedback hidden" id="feedback"></div>
-        <div class="actions">
-          <button class="secondary" id="quit-btn">Exit</button>
-          <button class="primary" id="submit-btn" disabled>Submit answer</button>
-          <button class="primary hidden" id="next-btn">Next question →</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="results hidden" id="results">
-      <div class="eyebrow">EXAM COMPLETED</div>
-      <h2>Your final result</h2>
-      <div class="score-circle"><strong id="score">0/40</strong><span id="percentage">0%</span></div>
-      <div class="result-grid">
-        <div><strong id="correct-count">0</strong><span>Correct</span></div>
-        <div><strong id="wrong-count">0</strong><span>Incorrect</span></div>
-        <div><strong id="unanswered-count">0</strong><span>Unanswered</span></div>
-      </div>
-      <p id="result-message"></p>
-      <h3 class="review-title">Review your mistakes</h3>
-      <div id="review-list"></div>
-      <button class="primary" id="restart-btn">Retake exam ↻</button>
-      <button class="secondary" id="home-btn">Back to home</button>
-    </section>
-  </main>
-  <footer>© 2027 ZNU Medicine · Batch 3 · Independent educational revision project</footer>
-  <script src="questions.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="top">
+  <div class="brand">ZNU <span>MEDICINE</span></div>
+  <div class="batch">BATCH 3 · PRACTICAL MICROBIOLOGY</div>
+</header>
+<main>
+<section class="intro">
+  <p class="eyebrow">IMAGE-BASED PRACTICAL MOCK EXAM</p>
+  <h1>Microbiology <em>Spotters</em></h1>
+  <p>Random questions using the practical images from your revision PDF.</p>
+  <div class="stats"><span id="totalCount">46 IMAGE ITEMS</span><span> · </span><span>Instant feedback</span><span> · </span><span>Final score</span></div>
+  <button id="startBtn" class="primary">Start random exam <b>→</b></button>
+</section>
+<section id="quiz" class="panel hidden">
+  <div class="progressrow"><span id="counter">Question 1 / 20</span><span id="scoreLive">Score: 0</span></div>
+  <div class="track"><div id="progress"></div></div>
+  <div class="topic" id="topic"></div>
+  <h2>Study the image and choose the correct identification / interpretation.</h2>
+  <img id="spotter" class="spotter" alt="Microbiology practical spotter">
+  <div id="options" class="options"></div>
+  <div id="feedback" class="feedback hidden"></div>
+  <div class="actions"><button id="submitBtn" class="primary" disabled>Check answer</button><button id="nextBtn" class="secondary hidden">Next question →</button></div>
+</section>
+<section id="result" class="panel hidden">
+  <p class="eyebrow">EXAM COMPLETED</p><h2>Your final result</h2>
+  <div class="resultNum" id="finalScore">0/20</div><p id="percent"></p>
+  <div class="resultgrid"><div><b id="correctNum">0</b><small>Correct</small></div><div><b id="wrongNum">0</b><small>Incorrect</small></div></div>
+  <h3>Review your mistakes</h3><div id="review"></div>
+  <button id="restartBtn" class="primary">Try another random exam ↻</button>
+</section>
+<footer>For ZNU Medicine · Batch 3 <span>Based on the supplied Practical Microbiology Revision PDF</span></footer>
+</main>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>
