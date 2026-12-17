@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZNU Medicine Batch 3 - Microbiology Practical Mock Exam">
+  <title>ZNU | Microbiology Practical</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">ZNU</span><span>MEDICINE <small>BATCH 3</small></span></div>
+    <span class="tag">PRACTICAL REVISION</span>
+  </header>
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="eyebrow">FACULTY OF HUMAN MEDICINE</div>
+      <h1>Microbiology<br><em>Practical Exam</em></h1>
+      <p class="lead">Test your practical knowledge, review explanations, and track your performance.</p>
+      <div class="stats">
+        <div><strong id="total-count">40</strong><span>Questions</span></div>
+        <div><strong>MCQ</strong><span>Format</span></div>
+        <div><strong>Instant</strong><span>Feedback</span></div>
+      </div>
+      <button class="primary" id="start-btn">Start Exam <span>→</span></button>
+      <p class="note">Questions are based on the uploaded ZNU practical revision PDF.</p>
+    </section>
+
+    <section class="exam hidden" id="exam">
+      <div class="exam-head">
+        <div><span class="eyebrow">PRACTICAL MOCK EXAM</span><h2>Question <span id="current-num">1</span><small> / <span id="total-num">40</span></small></h2></div>
+        <div class="timer-box"><span>PROGRESS</span><strong id="progress-label">0%</strong></div>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <div class="question-card">
+        <div class="q-meta"><span id="q-topic">MICROBIOLOGY</span><span id="answered-label">Not answered</span></div>
+        <h3 id="question-text"></h3>
+        <div class="options" id="options"></div>
+        <div class="feedback hidden" id="feedback"></div>
+        <div class="actions">
+          <button class="secondary" id="quit-btn">Exit</button>
+          <button class="primary" id="submit-btn" disabled>Submit answer</button>
+          <button class="primary hidden" id="next-btn">Next question →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="results hidden" id="results">
+      <div class="eyebrow">EXAM COMPLETED</div>
+      <h2>Your final result</h2>
+      <div class="score-circle"><strong id="score">0/40</strong><span id="percentage">0%</span></div>
+      <div class="result-grid">
+        <div><strong id="correct-count">0</strong><span>Correct</span></div>
+        <div><strong id="wrong-count">0</strong><span>Incorrect</span></div>
+        <div><strong id="unanswered-count">0</strong><span>Unanswered</span></div>
+      </div>
+      <p id="result-message"></p>
+      <h3 class="review-title">Review your mistakes</h3>
+      <div id="review-list"></div>
+      <button class="primary" id="restart-btn">Retake exam ↻</button>
+      <button class="secondary" id="home-btn">Back to home</button>
+    </section>
+  </main>
+  <footer>© 2027 ZNU Medicine · Batch 3 · Independent educational revision project</footer>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
